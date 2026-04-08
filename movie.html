@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            background: url('https://www.plex.tv/wp-content/uploads/2025/03/Watch-Free-Hero-2048x1152-1-1024x576.png');
+            color: white;
+            margin: 0;
+            padding: 80px 0 0; /* Added padding-top to prevent content from being hidden */
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            background-color: #000;
+            padding: 15px;
+            position: fixed; /* Makes the header static */
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+
+        nav ul li:hover {
+            background-color: red;
+            box-shadow: 0px 0px 10px red;
+            border-radius: 5px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 25px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+	    padding-top:55px;
+        }
+        .movie-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .movie {
+            background: #222;
+            padding: 15px;
+            width: 300px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(255, 0, 0, 0.5);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .movie:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 6px 12px rgba(255, 0, 0, 0.7);
+        }
+        iframe {
+            width: 100%;
+            height: 180px;
+            border-radius: 8px;
+        }
+        footer {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #111;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 style="color:yellow;">Movies Catalog</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="genres.html">Genres</a></li>
+                <li><a href="top-rated.html">Top Rated</a></li>
+                <li><a href="movie.html">Movies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="movie-grid">
+            <div class="movie"><iframe src="https://www.youtube.com/embed/eOrNdBpGMv8" allowfullscreen></iframe><h3>The Avengers (2012)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/AvcQtwnIWjE" allowfullscreen></iframe><h3>Yes I am Student (2024)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/YoHD9XEInc0" allowfullscreen></iframe><h3>Inception (2010)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/EXeTwQWrcwY" allowfullscreen></iframe><h3>The Dark Knight (2008)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/tFMo3UJ4B4g" allowfullscreen></iframe><h3>Interstellar (2014)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/6ZfuNTqbHE8" allowfullscreen></iframe><h3>Avengers: Infinity War (2018)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/vKQi3bBA1y8" allowfullscreen></iframe><h3>The Matrix (1999)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/8ugaeA-nMTc" allowfullscreen></iframe><h3>Iron Man (2008)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/u9Mv98Gr5pY" allowfullscreen></iframe><h3>Dune (2021)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/s7EdQ4FqbhY" allowfullscreen></iframe><h3>Pulp Fiction (1994)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/5PSNL1qE6VY" allowfullscreen></iframe><h3>Avatar (2009)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/hEJnMQG9ev8" allowfullscreen></iframe><h3>Gladiator (2000)</h3></div>
+            <div class="movie"><iframe src="https://www.youtube.com/embed/Z9AYPxH5NTM" allowfullscreen></iframe><h3>Frozen (2013)</h3></div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Movie Catalog</p>
+    </footer>
+
+</body>
+</html>
